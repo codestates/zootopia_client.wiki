@@ -12,7 +12,7 @@
   - 백엔드
     - [DB schema](https://github.com/codestates/zootopia_client/wiki/DB-schema)
     - [API](https://wj-kang.gitbook.io/codestates-project-zootopia)
-  - [Final App View]()
+- [Final App View]()
 
 
 
