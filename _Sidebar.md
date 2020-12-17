@@ -14,7 +14,7 @@
     - [API](https://wj-kang.gitbook.io/codestates-project-zootopia)
   - [Final App View]()
 
-- [기술 레퍼런스]()
+
 
 
   
