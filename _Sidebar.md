@@ -11,7 +11,7 @@
     - [UI Design](https://github.com/codestates/zootopia_client/wiki/UI-design)
   - 백엔드
     - [DB schema](https://github.com/codestates/zootopia_client/wiki/DB-schema)
-    - [API]()
+    - [API](https://wj-kang.gitbook.io/codestates-project-zootopia)
   - [Final App View]()
 
 - [기술 레퍼런스]()
