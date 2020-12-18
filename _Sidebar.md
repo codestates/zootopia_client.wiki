@@ -6,6 +6,7 @@
 
 - 기획
   - [Requirements](https://github.com/codestates/zootopia_client/wiki/Requirements)
+  - [workflow](https://github.com/codestates/zootopia_client/wiki/workflow)
   - 프론트엔드
     - [Wireframe](https://github.com/codestates/zootopia_client/wiki/Wireframe)
     - [UI Design](https://github.com/codestates/zootopia_client/wiki/UI-design)
