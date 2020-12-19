@@ -1,1 +1,1 @@
-![UI Design](https://user-images.githubusercontent.com/68838884/102688194-5bc26380-4238-11eb-98c8-6e8394adc43f.png)
+![UI](https://user-images.githubusercontent.com/68838884/102688920-9b3f7e80-423d-11eb-9c15-64fa929ea021.png)
