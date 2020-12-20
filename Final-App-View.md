@@ -27,7 +27,7 @@
 <img src="https://user-images.githubusercontent.com/68838884/102716802-7c1a1d00-4321-11eb-9099-832a3ed1ae11.gif" alt="send post" />
 </details>
 <details>
-<summary>포스트 보가</summary>
+<summary>포스트 보기</summary>
 <img src="https://user-images.githubusercontent.com/68838884/102716146-48d58f00-431d-11eb-87f8-1dc956744625.gif" alt="see post" />
 </details>
 <details>
