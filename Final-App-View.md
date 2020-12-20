@@ -1,5 +1,6 @@
 <details>
 <summary>Social Login(Google)</summary>
+![social login](https://user-images.githubusercontent.com/68838884/102715089-3f94f400-4316-11eb-8a63-c017dbcd8cdc.gif)
 </details>
 <details>
 <summary>Social Login(Github)</summary>
