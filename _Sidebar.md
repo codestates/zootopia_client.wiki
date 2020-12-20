@@ -4,10 +4,10 @@
 - 기획
   - [Requirements](https://github.com/codestates/zootopia_client/wiki/Requirements)
   - [workflow](https://github.com/codestates/zootopia_client/wiki/workflow)
-  - 프론트엔드
+  - Front-end
     - [Wireframe](https://github.com/codestates/zootopia_client/wiki/Wireframe)
     - [UI Design](https://github.com/codestates/zootopia_client/wiki/UI-design)
-  - 백엔드
+  - Back-end
     - [DB schema](https://github.com/codestates/zootopia_client/wiki/DB-schema)
     - [API](https://wj-kang.gitbook.io/codestates-project-zootopia)
 - [Final App View](https://github.com/codestates/zootopia_client/wiki/Final-App-View)
