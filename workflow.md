@@ -7,4 +7,4 @@
 ![메인 서버 workflow](https://user-images.githubusercontent.com/68472067/102691557-aea81500-4250-11eb-8251-a41d1c7730e8.jpg)
 
 ## Chat server workflow
-![채팅 서버 workflow (1)](https://user-images.githubusercontent.com/68472067/102704809-7ee62500-42c3-11eb-9bb9-d0bdcb84c1b0.jpg)
+![채팅 서버 workflow](https://user-images.githubusercontent.com/68472067/102705134-58c28400-42c7-11eb-846b-e5e478e627d2.jpeg)
