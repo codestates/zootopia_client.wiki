@@ -24,7 +24,7 @@
 </details>
 <details>
 <summary>포스트 쓰기</summary>
-<img src="https://user-images.githubusercontent.com/68838884/102716106-0ad86b00-431d-11eb-8628-f5a62d128600.gif" alt="send post" />
+<img src="https://user-images.githubusercontent.com/68838884/102716802-7c1a1d00-4321-11eb-9099-832a3ed1ae11.gif" alt="send post" />
 </details>
 <details>
 <summary>포스트 보가</summary>
