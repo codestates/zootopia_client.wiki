@@ -32,19 +32,19 @@
 </details>
 <details>
 <summary>포스트 수정</summary>
-<img src="https://user-images.githubusercontent.com/68838884/102716209-ac5fbc80-431d-11eb-8978-c63a984a7a68.gif" alt="update post" />
+<img src="https://user-images.githubusercontent.com/68838884/102766922-32354380-43c2-11eb-8b43-793bc95cc976.gif" alt="update post" />
 </details>
 <details>
 <summary>포스트 삭제</summary>
-<img src="https://user-images.githubusercontent.com/68838884/102716238-ea5ce080-431d-11eb-9676-c4f661c46079.gif" alt="delete post" />
+<img src="https://user-images.githubusercontent.com/68838884/102766980-4711d700-43c2-11eb-9005-7eeba162dfd8.gif" alt="delete post" />
 </details>
 <details>
 <summary>댓글 쓰기</summary>
-<img src="https://user-images.githubusercontent.com/68838884/102716278-3576f380-431e-11eb-90be-29c1da8a2c2f.gif" alt="write comment" />
+<img src="https://user-images.githubusercontent.com/68838884/102767408-df0fc080-43c2-11eb-9842-74bc98575023.gif" alt="write comment" />
 </details>
 <details>
 <summary>댓글 수정</summary>
-<img src="https://user-images.githubusercontent.com/68838884/102716315-7ec74300-431e-11eb-84dd-82509bb8419b.gif" alt="write comment" />
+<img src="https://user-images.githubusercontent.com/68838884/102767370-cb645a00-43c2-11eb-9396-4ebd56de9f52.gif" alt="write comment" />
 </details>
 <details>
 <summary>댓글 삭제</summary>
