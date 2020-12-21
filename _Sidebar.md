@@ -1,6 +1,10 @@
 - [Zootopia](https://github.com/codestates/zootopia_client/wiki)
 
-- [팀 소개](https://github.com/codestates/zootopia_client/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+- 팀 소개
+  - 홍용기
+  - 임채영
+  - 피승권
+  - 강원준
 - 기획
   - [Requirements](https://github.com/codestates/zootopia_client/wiki/Requirements)
   - [workflow](https://github.com/codestates/zootopia_client/wiki/workflow)
