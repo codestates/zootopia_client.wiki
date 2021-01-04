@@ -6,8 +6,9 @@
   - [피승권](https://github.com/codestates/zootopia_client/wiki/%ED%94%BC%EC%8A%B9%EA%B6%8C)
   - [강원준](https://github.com/codestates/zootopia_client/wiki/%EA%B0%95%EC%9B%90%EC%A4%80)
 - 기획
+  - [Skill & Stack](https://github.com/codestates/zootopia_client/wiki/Skill-&-Stack)
   - [Requirements](https://github.com/codestates/zootopia_client/wiki/Requirements)
-  - [workflow](https://github.com/codestates/zootopia_client/wiki/workflow)
+  - [Workflow](https://github.com/codestates/zootopia_client/wiki/workflow)
   - Front-end
     - [Wireframe](https://github.com/codestates/zootopia_client/wiki/Wireframe)
     - [UI Design](https://github.com/codestates/zootopia_client/wiki/UI-design)
